@@ -1,0 +1,25 @@
+/* 입체 집 화면 모양(12/26) — app.js와 짝 */
+#mh{background:#fff;border:1px solid #e4dfd3;border-radius:12px;overflow:hidden;color:#1a2233;line-height:1.4;font-size:14px}
+#mh [hidden]{display:none!important}
+#mh button{font:inherit;color:inherit;background:#fff;border:1px solid #d9d2c3;border-radius:20px;padding:8px 13px;min-height:38px;cursor:pointer;white-space:nowrap}
+#mh button.on{background:#0b1a30;border-color:#0b1a30;color:#fff;font-weight:700}
+#mh button:focus-visible,#mh canvas:focus-visible{outline:3px solid #c2a15f;outline-offset:-2px}
+.mh-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:10px}.mh-seg{display:flex;gap:5px}
+.mh-stage{position:relative;height:min(62vh,560px);min-height:340px;background:#efeae0;overflow:hidden}
+.mh-stage>canvas:first-child{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.mh-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#mh .mh-labels button{position:absolute;left:0;top:0;pointer-events:auto;min-height:0;padding:3px 9px;font-size:13px;background:rgba(255,255,255,.92);border-color:#c2a15f;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.mh-tools{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+#mh .mh-tools button{background:rgba(255,255,255,.93);min-width:42px;padding:8px 10px}
+.mh-map{position:absolute;left:10px;top:10px;width:clamp(92px,18%,150px);height:auto;background:rgba(255,255,255,.75);border-radius:6px;padding:4px;pointer-events:none}
+.mh-here{position:absolute;left:10px;bottom:10px;background:rgba(11,26,48,.82);color:#fff;padding:5px 11px;border-radius:14px;font-weight:700;pointer-events:none}
+.mh-hint{position:absolute;left:50%;bottom:46px;transform:translateX(-50%);background:rgba(11,26,48,.86);color:#fff;padding:8px 14px;border-radius:18px;width:max-content;max-width:88%;text-align:center;opacity:0;transition:opacity .3s;pointer-events:none}.mh-hint.on{opacity:1}
+.mh-fade{position:absolute;inset:0;background:#efeae0;opacity:0;transition:opacity .16s;pointer-events:none}.mh-fade.on{opacity:1}
+.mh-foot{padding:10px}.mh-chips{display:flex;flex-wrap:wrap;gap:6px;position:relative}.mh-opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid #eee7d9}
+#mh .mh-opts button{border-radius:8px}.mh-err{padding:24px;text-align:center}
+#mh.big{position:fixed;inset:0;z-index:99;border:0;border-radius:0;display:flex;flex-direction:column}#mh.big .mh-stage{flex:1;height:auto;min-height:0}
+#mh.big .mh-chips{flex-wrap:nowrap;overflow-x:auto}#mh.big .mh-opts{margin-top:8px;padding-top:8px}.mh-lock,.mh-lock body{overflow:hidden}
+@media(max-width:560px){.mh-hint{font-size:13px;max-width:96%;padding:7px 11px}.mh-stage{height:58vh}#mh .mh-seg button{padding:7px 10px}#mh .mh-labels button{font-size:11px;padding:2px 6px}.mh-bar{padding:8px}}
+/* 눕힌 휴대폰: 단추를 한 줄로 모아 그림을 크게 */
+@media(max-height:480px){.mh-stage{height:78vh;min-height:240px}.mh-bar,.mh-foot{padding:5px 8px}#mh button{min-height:34px;padding:5px 11px}#mh .mh-labels button{min-height:0;padding:2px 6px;font-size:11px}.mh-map{width:110px}
+#mh.big .mh-foot{display:flex;gap:8px}#mh.big .mh-chips{flex:1;min-width:0}#mh.big .mh-opts{flex-wrap:nowrap;margin:0;padding:0;border:0}}

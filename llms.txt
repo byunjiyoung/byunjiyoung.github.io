@@ -15,11 +15,12 @@
 - 페이스북: https://www.facebook.com/profile.php?id=61594757487465
 
 ## 단지별 안내
-- [영종 진아레히](https://byunjiyoung.github.io/jinarehi.html): 영종 진아레히(영종하늘도시 A23BL) 547세대 분양권·매매 상담. 전용 84㎡ 3타입, 2027년 5월 입주 예정.
+- [영종 진아레히](https://byunjiyoung.github.io/jinarehi.html): 영종 진아레히(영종하늘도시 A23BL) 547세대 분양권·매매 상담. 층별 분양가, 84A·84B·84C 타입, 동별 층수, 주차, 학교, 2027년 5월 입주 예정.
 - [운서역 대라수 어썸에듀](https://byunjiyoung.github.io/daerasu.html): 영종도 운서역 대라수 어썸에듀 매매·전세·월세 상담. 84A·84B·84C 타입, 바로 입주 가능, 인천윤슬초 배정 예정.
 - [영종오션파크 모아엘가 그랑데](https://byunjiyoung.github.io/moaelga.html): 영종오션파크 모아엘가 그랑데 560세대 매매·전세·월세 상담. 84~135㎡ 타입, 동·호수별 안내.
 - [한빛타워](https://byunjiyoung.github.io/hanbit.html): 영종도 운남동 한빛타워 상가·병의원·학원 분양·임대 상담. 지하 3층~지상 10층, 주차 84대, 3면 코너.
 - [인천영종국제도시 대방 디에트르 라메르](https://byunjiyoung.github.io/detre.html): 인천영종국제도시 디에트르 라메르(대방건설) 1,009세대 분양 상담. 최고 49층, 84~113㎡, 2029년 10월 입주 예정.
+- [영종 진아레히 사이버 모델하우스](https://byunjiyoung.github.io/jinarehi-modelhouse.html): 84A·84B·84C를 입체로 돌려 보고 방 안을 걸어 보는 쪽(공식 평면도를 보고 직접 만든 이해용 그림). 타입 차이, 동·호수별 타입 표, 공식 VR 연결
 
 ## 매물 숫자
 - [영종도 아파트 매물 숫자 표](https://byunjiyoung.github.io/listings.html): 2026년 12월 25일 기준 매매 3,010집, 전세 180집, 월세 151집. 단지별 매물 수와 매매 호가(네이버부동산 광고, 같은 집은 하나로 묶음)
